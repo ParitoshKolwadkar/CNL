@@ -1,0 +1,9 @@
+How to Compile:
+g++ assignment_8/udp_server.cpp -o assignment_8/udp_server.exe -lws2_32
+g++ assignment_8/udp_client.cpp -o assignment_8/udp_client.exe -lws2_32
+
+How to Run:
+1. First, run the UDP server:
+   assignment_8/udp_server.exe
+2. Then, in another terminal, run the UDP client:
+   assignment_8/udp_client.exe
